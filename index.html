@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <form onsubmit="submitForm(event)" method="POST" class="max-w-md mx-auto mt-16 bg-white shadow-xl rounded-2xl p-6 space-y-4">
+
+  <h2 class="text-2xl font-semibold text-gray-800 text-center">
+    Contact Us
+  </h2>
+
+  <div>
+    <label class="block text-sm font-medium text-gray-700 mb-1">
+      Name
+    </label>
+    <input
+      type="text"
+      name="name"
+      required
+      minlength="6"
+      placeholder="Enter Your full name"
+      class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+    >
+  </div>
+
+  <div>
+    <label class="block text-sm font-medium text-gray-700 mb-1">
+      Email
+    </label>
+    <input
+      type="email"
+      name="email"
+      required
+      placeholder="Enter your email"
+      class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+    >
+  </div>
+
+  <div>
+    <label class="block text-sm font-medium text-gray-700 mb-1">
+      Phone Number
+    </label>
+    <input
+      type="tel"
+      name="phone"
+      required
+      pattern="^\+?\d{10,15}$"
+      minlength="10"
+      maxlength="15"
+      placeholder="9876543210"
+      class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+    >
+  </div>
+
+  <div>
+    <label class="block text-sm font-medium text-gray-700 mb-1">
+      Subject
+    </label>
+    <input
+      type="text"
+      name="subject"
+      required
+      minlength="10"
+      placeholder="Subject"
+      class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+    >
+  </div>
+
+  <div>
+    <label class="block text-sm font-medium text-gray-700 mb-1">
+      Message
+    </label>
+    <textarea
+      name="message"
+      required
+      minlength="30"
+      placeholder="Write your message..."
+      class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+    ></textarea>
+  </div>
+
+  <button
+    type="submit"
+    name="submitted"
+    class="w-full bg-black text-white py-2 rounded-lg font-medium hover:bg-blue-700 transition"
+  >
+    Send Message
+  </button>
+
+</form>
+
+    <script src="/main.js"></script>
+</body>
+</html>
